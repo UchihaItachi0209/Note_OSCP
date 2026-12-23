@@ -1,27 +1,9 @@
-# OSCP PEN-200 — Cheat Sheet Thi Thực Chiến
-
-> **Cấu trúc thi:** 5h · 6 máy · 4 Linux · 2 Windows · 1 Domain (AD)
-> **3 vùng mạng:** Kali → DMZ → Nội bộ → AD · Tối đa 2 lớp proxy
-
----
-
-## 🗺️ EXAM TOPOLOGY & CHIẾN LƯỢC
-
-```
-Kali (tun0)
-   │
-   ├─[Chisel Tunnel L1]─► PIVOT1/DMZ (eth0: 10.x.x.x ↔ eth1: 192.168.x.x)
-   │                           │
-   │                      [Chisel Tunnel L2]
-   │                           │
-   │                      PIVOT2/Nội bộ (eth0: 192.168.x.x ↔ eth1: 172.16.x.x)
-   │                           │
-   └───────────────────────── AD Domain (172.16.x.x) ◄── CHỈ từ Nội bộ!
-```
-
+# OSCP PEN-200
+https://app.notion.com/p/OSCP-2026-Resource-38ffc7553bcc801f8c3cd93231135ebc
+https://app.notion.com/p/Flow-2026-OSCP-3aefc7553bcc80b2b828d6b5d6edfd1b
 **Thứ tự ưu tiên trên mỗi máy:**
 1. `nmap -p- -sV` đầy đủ → không bỏ sót port ẩn
-2. Enum từng service → tìm CVE 2023+
+2. Enum từng service → tìm  2023+
 3. Khai thác → shell → upgrade shell
 4. Thu thập credentials, card mạng mới
 5. Đặt Chisel/Ligolo pivot nếu có subnet mới
