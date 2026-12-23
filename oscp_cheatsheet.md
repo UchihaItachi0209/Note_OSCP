@@ -16,11 +16,7 @@ https://app.notion.com/p/PEN-200-IPMAC-2026-351fc7553bcc802dbf7fd6f62274ee99
 5. Đặt Chisel/Ligolo pivot nếu có subnet mới
 6. PrivEsc → root/SYSTEM → dump all creds
 
-**Time budget (5h = 300 phút):**
-- Recon đầu: 15 phút (nmap toàn bộ)
-- Mỗi máy DMZ: 30-40 phút
-- PrivEsc + pivot: 20 phút/máy
-- AD final: 40 phút
+
 
 ---
 
