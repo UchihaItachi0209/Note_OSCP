@@ -4,6 +4,7 @@
 > - [OSCP 2026 Resource](https://app.notion.com/p/OSCP-2026-Resource-38ffc7553bcc801f8c3cd93231135ebc)
 > - [Flow 2026 OSCP](https://app.notion.com/p/Flow-2026-OSCP-3aefc7553bcc80b2b828d6b5d6edfd1b)
 > - [PEN-200 IP/MAC 2026 — Ligolo module port forwarding](https://app.notion.com/p/PEN-200-IPMAC-2026-351fc7553bcc802dbf7fd6f62274ee99)
+> - [LAB-PEN-200](https://app.notion.com/p/OSCP-LAB-2026-405fc7553bcc80e08551c8e0624855fb)
 
 ---
 
