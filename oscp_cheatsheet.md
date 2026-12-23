@@ -1,9 +1,13 @@
 # OSCP PEN-200
-** Đường dẫn link notions:**
+**Đường dẫn link notions:**
 
 https://app.notion.com/p/OSCP-2026-Resource-38ffc7553bcc801f8c3cd93231135ebc
 
 https://app.notion.com/p/Flow-2026-OSCP-3aefc7553bcc80b2b828d6b5d6edfd1b
+
+### Chứa cách setup ligolo module port forwarding
+https://app.notion.com/p/PEN-200-IPMAC-2026-351fc7553bcc802dbf7fd6f62274ee99
+
 **Thứ tự ưu tiên trên mỗi máy:**
 1. `nmap -p- -sV` đầy đủ → không bỏ sót port ẩn
 2. Enum từng service → tìm  2023+
