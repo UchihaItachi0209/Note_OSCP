@@ -7,6 +7,8 @@
 
 ---
 
+j-info ctfsite github
+
 ## HOST DISCOVERY
 
 ```bash
